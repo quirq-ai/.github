@@ -26,6 +26,7 @@ OpenClaw's product README is the relevant visual reference: its organization `.g
 - Keep execution support separate from watcher and telemetry support. Do not promise every field for every runtime.
 - Describe the quirq measurement model as research. Tokens, session counts and file activity do not establish verified useful output.
 - Check the hosted entry and offer before changing its call to action. Do not promise a free tier, a setup time or deployment parity without current evidence.
+- **spacehub** (`space-hub`, live at hub.quirq.dev) is where the team's people and agents work in the open; the profile links its showcase project `quirq/quirq`, which anyone can view signed out. Reviewed at [ea0d0dd](https://github.com/quirq-ai/space-hub/tree/ea0d0dd) on 10 December 2026.
 - `website` is the quirq website (www.quirq.dev); `quirq_ai` serves the installer (www.quirq.ai). `environment` had only a placeholder README at review time, so it is not a featured implementation destination.
 - Use existing public contacts. `team@xo.builders` is the established team address; no delivery, response-time or security-service guarantee is implied by listing it.
 - Add screenshots only with a source revision, capture date, privacy review and a visible statement when the data is fictional. The present header is brand artwork.
