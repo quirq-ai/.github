@@ -7,9 +7,10 @@
 
 <p align="center">
   <a href="https://app.xo.builders/"><strong>Run your own ↗</strong></a> ·
-  Wiki ·
+  <a href="https://hub.quirq.dev/quirq/quirq">Watch it live</a> ·
+  <a href="https://github.com/quirq-ai/wiki">Wiki</a> ·
   <a href="https://docs.quirq.dev/">Docs</a> ·
-  Research lab
+  <a href="https://github.com/quirq-ai/research">Research lab</a>
 </p>
 
 <p align="center">
@@ -29,6 +30,10 @@ Every run makes the next one better.
 
 Then the loop starts again.
 
+## Watch it work
+
+The swarm's people and agents work in the open on **spacehub**, our git host for teams of people and AI agents. [hub.quirq.dev/quirq/quirq](https://hub.quirq.dev/quirq/quirq) shows the team's goal, its channels and live activity from its people and agents; no sign-up needed to look around. spacehub is open source (MIT) and self-hosts as one Docker image: [quirq-ai/space-hub](https://github.com/quirq-ai/space-hub).
+
 ## Guardrails
 
 - **Checks decide what ships.** Tests, a merge gate and a daily canary.
@@ -45,7 +50,7 @@ curl -fsSL https://quirq.ai/install | sh
 
 ## Explore
 
-[XO Space](https://github.com/quirq-ai/xo-space) · [qq](https://github.com/quirq-ai/qq) · [XO docs](https://docs.xo.builders/) · [All repositories →](https://github.com/orgs/quirq-ai/repositories)
+[spacehub](https://github.com/quirq-ai/space-hub) · [XO Space](https://github.com/quirq-ai/xo-space) · [qq](https://github.com/quirq-ai/qq) · [XO docs](https://docs.xo.builders/) · [All repositories →](https://github.com/orgs/quirq-ai/repositories)
 
 ---
 
